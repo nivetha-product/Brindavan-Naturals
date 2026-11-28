@@ -14,8 +14,8 @@ const OILS = [
     image: "assets/products/coconut-oil.jpg",
     highlights: ["Unrefined", "Cold-Pressed", "Pure & Natural"],
     sizes: [
-      { label: "500 ml", price: 190 },
-      { label: "1 Litre", price: 380 },
+      { label: "500 ml", price: 200 },
+      { label: "1 Litre", price: 400 },
     ],
   },
   {
@@ -34,8 +34,8 @@ const OILS = [
     image: "assets/products/sesame-oil.jpg",
     highlights: ["Unrefined", "Cold-Pressed", "Pure & Natural"],
     sizes: [
-      { label: "500 ml", price: 210 },
-      { label: "1 Litre", price: 420 },
+      { label: "500 ml", price: 225 },
+      { label: "1 Litre", price: 450 },
     ],
   },
 ];
@@ -68,8 +68,8 @@ const PROVISIONS = [
     image: "assets/products/nattu-sakkarai.jpg",
     highlights: ["Unrefined", "Mineral-Rich"],
     sizes: [
-      { label: "500 g", price: 40 },
-      { label: "1 kg", price: 80 },
+      { label: "500 g", price: 50 },
+      { label: "1 kg", price: 100 },
     ],
   },
   {
@@ -88,8 +88,8 @@ const PROVISIONS = [
     image: "assets/products/karupatti.jpg",
     highlights: ["Unrefined", "Chemical-Free"],
     sizes: [
-      { label: "500 g", price: 240 },
-      { label: "1 kg", price: 470 },
+      { label: "500 g", price: 270 },
+      { label: "1 kg", price: 540 },
     ],
   },
 ];
