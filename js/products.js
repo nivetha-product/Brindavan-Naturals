@@ -14,8 +14,8 @@ const OILS = [
     image: "assets/products/coconut-oil.jpg",
     highlights: ["Unrefined", "Cold-Pressed", "Pure & Natural"],
     sizes: [
-      { label: "500 ml", price: 200 },
-      { label: "1 Litre", price: 400 },
+      { label: "500 ml", price: 190 },
+      { label: "1 Litre", price: 380 },
     ],
   },
   {
@@ -50,7 +50,7 @@ const PROVISIONS = [
     image: "assets/products/kalkandu.jpg",
     highlights: ["Handmade", "Naturally Sweet"],
     sizes: [
-      { label: "200 g", price: 160 },
+      { label: "200 g", price: 140 },
     ],
   },
   {

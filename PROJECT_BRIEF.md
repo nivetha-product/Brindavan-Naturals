@@ -59,7 +59,7 @@ easy to swap later). Real bottle photos will replace them.
 
 | Product | 500 ml | 1 Litre |
 |---------|--------|---------|
-| Cold-Pressed Coconut Oil | ₹200 | ₹400 |
+| Cold-Pressed Coconut Oil | ₹190 | ₹380 |
 | Cold-Pressed Groundnut Oil | ₹175 | ₹350 |
 | Cold-Pressed Sesame Oil | ₹225 | ₹450 |
 
@@ -71,7 +71,7 @@ easy to swap later). Real bottle photos will replace them.
 | Marthandam Honey | 1 kg | ₹320 |
 | Panam Karupatti (Palm Jaggery) | 500 g | ₹270 |
 | Panam Karupatti (Palm Jaggery) | 1 kg | ₹540 |
-| Panam Kalkandu (Palm Candy) | 200 g | ₹160 |
+| Panam Kalkandu (Palm Candy) | 200 g | ₹140 |
 | Nattu Sakkarai (Country Sugar) | 500 g | ₹50 |
 | Nattu Sakkarai (Country Sugar) | 1 kg | ₹100 |
 | Himalayan Pink Salt | 1 kg | ₹80 |
